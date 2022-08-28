@@ -1,0 +1,1 @@
+CloudBnB Redux State Shape
