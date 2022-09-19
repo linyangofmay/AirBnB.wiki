@@ -10,18 +10,41 @@ CloudBnB Redux State Shape
        password
    }, 
 
-       spots:{address, city, state, country, lat, lng, name, description, price, imageurl },
+       allSpots:
+       {
+       "Spots":
+
+       [{address, city, state, country, lat, lng, name, description, price, imageurl}]
+       },
+        
+      singleSpot:{
+        spotData,
+        Images:[{imagesData}],
+        Owner:{OwnerData},
+      
+      },
 
 
+       spotReviews:
+       {Reviews:[
+        {
+         reviewData,
+         User:{userData},
+         Images:[imagesData],
+         }
+        ]
+        },
 
-       reviews:{review, spotId, userId, stars}
+       userReivews:{
+       "Reviews" :[ {
+        reviewData,
+        User:{ userData },
+        Spot:{spotData},
+        Images:[imagesData],
+       }
+       ]
+       }
 }
-
-
-
-
-
-
 
  
 }
